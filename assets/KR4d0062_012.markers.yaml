@@ -826,6 +826,7 @@ markers:
   - {type: substitution, offset: 1983, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20377}}
   - {type: substitution, offset: 1985, original: 閑, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20377}}
   - {type: punctuation, offset: 1987, content: (, id: KR4d0062_krp_012-bkkpn1}
+  - {type: voice, offset: 1987, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 1991, content: /, id: KR4d0062_krp_012-bkkpn2}
   - {type: punctuation, offset: 1991, content: ), id: KR4d0062_krp_012-bkkpn3}
   - {type: 'kr:newline', offset: 1991, content: '
@@ -1120,4 +1121,4 @@ markers:
 
       ', id: KR4d0062_krp_012-bkkkrnewl233}
   back: []
-hash: sha256:4bf83d0494ef7a6a066139417464e35effeb357b316024fe32b9aa3315ac9d74
+hash: sha256:20cc2b85b40648d4b660f2d229f2f29c4274ce4db6089d5d0b38c8ff5ffde8cc

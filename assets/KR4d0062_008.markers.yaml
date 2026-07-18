@@ -28,6 +28,7 @@ markers:
   - {type: substitution, offset: 31, original: 㑹, replacement: 會, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0002}}
   - {type: substitution, offset: 32, original: 隠, replacement: 隱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20614}}
   - {type: punctuation, offset: 34, content: (, id: KR4d0062_krp_008-bkkpn1}
+  - {type: voice, offset: 34, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR4d0062_krp_008-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR4d0062_krp_008-bkkpn3}
   - {type: 'kr:newline', offset: 43, content: '
@@ -91,6 +92,7 @@ markers:
   - {type: line-break, offset: 175, content: '', id: KR4d0062_WYG_008-1b08}
   - {type: variant, offset: 179, length: 1, content: 畫, WYG: 􅀞}
   - {type: punctuation, offset: 182, content: (, id: KR4d0062_krp_008-bkkpn4}
+  - {type: voice, offset: 182, length: 10, name: note, id: n2}
   - {type: punctuation, offset: 187, content: /, id: KR4d0062_krp_008-bkkpn5}
   - {type: punctuation, offset: 192, content: ), id: KR4d0062_krp_008-bkkpn6}
   - {type: 'kr:newline', offset: 192, content: '
@@ -184,6 +186,7 @@ markers:
   - {type: indent, offset: 434, content: 　　, id: KR4d0062_krp_008-bkkind12}
   - {type: punctuation, offset: 437, content: (, id: KR4d0062_krp_008-bkkpn7}
   - {type: substitution, offset: 437, original: 熈, replacement: 熙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17668}}
+  - {type: voice, offset: 437, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 441, content: /, id: KR4d0062_krp_008-bkkpn8}
   - {type: punctuation, offset: 441, content: ), id: KR4d0062_krp_008-bkkpn9}
   - {type: 'kr:newline', offset: 441, content: '
@@ -651,6 +654,7 @@ markers:
       ', id: KR4d0062_krp_008-bkkkrnewl133}
   - {type: line-break, offset: 1761, content: '', id: KR4d0062_WYG_008-8a08}
   - {type: punctuation, offset: 1779, content: (, id: KR4d0062_krp_008-bkkpn10}
+  - {type: voice, offset: 1779, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1780, content: /, id: KR4d0062_krp_008-bkkpn11}
   - {type: punctuation, offset: 1781, content: ), id: KR4d0062_krp_008-bkkpn12}
   - {type: 'kr:newline', offset: 1783, content: '
@@ -721,6 +725,7 @@ markers:
   - {type: indent, offset: 1934, content: 　　, id: KR4d0062_krp_008-bkkind32}
   - {type: punctuation, offset: 1940, content: (, id: KR4d0062_krp_008-bkkpn13}
   - {type: substitution, offset: 1940, original: 熈, replacement: 熙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17668}}
+  - {type: voice, offset: 1940, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 1944, content: /, id: KR4d0062_krp_008-bkkpn14}
   - {type: punctuation, offset: 1944, content: ), id: KR4d0062_krp_008-bkkpn15}
   - {type: 'kr:newline', offset: 1944, content: '
@@ -1028,6 +1033,7 @@ markers:
       ', id: KR4d0062_krp_008-bkkkrnewl211}
   - {type: line-break, offset: 2670, content: '', id: KR4d0062_WYG_008-12b05}
   - {type: punctuation, offset: 2682, content: (, id: KR4d0062_krp_008-bkkpn16}
+  - {type: voice, offset: 2682, length: 3, name: note, id: n6}
   - {type: punctuation, offset: 2684, content: /, id: KR4d0062_krp_008-bkkpn17}
   - {type: punctuation, offset: 2685, content: ), id: KR4d0062_krp_008-bkkpn18}
   - {type: 'kr:newline', offset: 2692, content: '
@@ -1227,4 +1233,4 @@ markers:
 
       ', id: KR4d0062_krp_008-bkkkrnewl251}
   back: []
-hash: sha256:3f669f1c18e1784a5af0245be401016545b0d0f92a43bc11c2e52ef51d737ea4
+hash: sha256:ed04a2deb28486d1457007a85ebc3c8083d73c337d1b964f938de5e645993604
